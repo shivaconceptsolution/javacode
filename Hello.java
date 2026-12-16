@@ -5,6 +5,7 @@ class Hello
        System.out.println("hello world");
        System.out.println("Welcome in java");
        System.out.println("TEST JENKINS");
+       System.out.println("TEST JENKINS 2");
    }
 
 }
